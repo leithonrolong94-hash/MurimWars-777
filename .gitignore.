@@ -1,0 +1,23 @@
+
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+
+# Maven
+target/
+
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+nbbuild/
+nbdist/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuración local
+.DS_Store
+Thumbs.db
