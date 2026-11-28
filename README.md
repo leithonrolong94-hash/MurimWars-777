@@ -25,4 +25,6 @@ Murim Wars es un proyecto formativo que permite visualizar y registrar productos
 4. Abrir la aplicación desde el navegador.
 
 ## Autor
-Proyecto formativo Murim Wars.
+Autor: Leithon David Rolong Burgos
+Programa: Análisis y Desarrollo de Software (ADSO)
+Ficha: 3336152
